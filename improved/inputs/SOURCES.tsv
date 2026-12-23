@@ -1,0 +1,3 @@
+file	address	date	sha256	note
+paper.pdf (not in this folder)	https://scholarship.law.umn.edu/faculty_articles/1155	2026-12-22	8d30b4d2f2ebd4a17e66e3455ad27ef81341ba903954b68bc4cd56d63bdd98d8	journal edition, 38 PDF pages, in copyright; the site puts a dated cover page on each download, so a new copy may have another sha256
+printed_table1.csv	the same PDF, Table 1, PDF page 17	2026-12-23		18 values and their intervals, typed from the paper

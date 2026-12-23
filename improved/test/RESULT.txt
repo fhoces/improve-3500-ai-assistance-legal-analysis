@@ -1,0 +1,32 @@
+MADE UP FILES, FOR EXECUTION ONLY
+passed  planted grading difference comes back as the correction
+passed  no correction for multiple choice
+passed  same order in both gradings gives a rank correlation of 1
+passed  a perfect score gives 100
+passed  Table 1 values equal a second calculation
+passed  time table
+passed  strict rule gives lower essay percentiles and never higher ones
+passed  without the correction only the essays move
+passed  interval equals scipy, bca, assisted mean
+passed  interval equals scipy, bca, assisted sd
+passed  interval equals scipy, bca, human sd
+passed  interval equals scipy, bca, mean change
+passed  interval equals scipy, bca, sd change
+passed  interval equals scipy, percentile, assisted mean
+passed  interval equals scipy, percentile, assisted sd
+passed  interval equals scipy, percentile, human sd
+passed  interval equals scipy, percentile, mean change
+passed  interval equals scipy, percentile, sd change
+passed  same seed, same result
+passed  participant without a class score is refused
+passed  a writer listed twice is refused
+passed  an empty score is refused
+passed  an unknown kind is refused
+passed  an unknown option is refused
+passed  the command line writes its four tables and the time table
+passed  students per value come back from the curve
+passed  gains under the next best placements
+passed  placing on the dots respects both scores
+passed  impossible placement gives none
+passed  values apart by reading error only are joined
+30 of 30 passed

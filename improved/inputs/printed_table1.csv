@@ -1,0 +1,20 @@
+# Table 1 of the paper, journal page 399
+exam,row,p_value,p_low,p_high
+mc,human mean,59.1,49.9,67.3
+mc,assisted mean,88.0,81.0,92.8
+mc,mean change,28.9,20.3,38.4
+mc,human sd,25.8,21.4,31.7
+mc,assisted sd,16.9,12.5,20.9
+mc,sd change,-8.9,-16.1,-2.7
+essay,human mean,49.5,39.1,59.2
+essay,assisted mean,53.0,43.3,62.1
+essay,mean change,3.5,-6.7,15.3
+essay,human sd,29.4,25.1,34.9
+essay,assisted sd,28.0,23.8,32.8
+essay,sd change,-1.4,-8.2,5.2
+insurance,human mean,47.5,33.4,63.3
+insurance,assisted mean,46.3,32.2,58.1
+insurance,mean change,-1.3,-9.7,7.7
+insurance,human sd,31.6,25.2,39.6
+insurance,assisted sd,27.2,21.9,33.8
+insurance,sd change,-4.4,-12.4,3.0

@@ -1,0 +1,25 @@
+row,value,low,high,students,exam,p_value,p_low,p_high
+human mean,59.106,49.877,67.48,32,mc,59.1,49.9,67.3
+assisted mean,87.962,81.249,92.899,32,mc,88.0,81.0,92.8
+mean change,28.856,20.145,38.626,32,mc,28.9,20.3,38.4
+human sd,25.825,21.486,31.832,32,mc,25.8,21.4,31.7
+assisted sd,16.88,12.563,20.9,32,mc,16.9,12.5,20.9
+sd change,-8.946,-16.066,-2.638,32,mc,-8.9,-16.1,-2.7
+human mean,56.385,44.733,67.494,23,"mc, each dot once",,,
+assisted mean,84.218,75.685,90.766,23,"mc, each dot once",,,
+mean change,27.833,16.592,41.057,23,"mc, each dot once",,,
+human sd,28.267,23.161,35.108,23,"mc, each dot once",,,
+assisted sd,18.558,14.487,22.249,23,"mc, each dot once",,,
+sd change,-9.709,-17.98,-2.534,23,"mc, each dot once",,,
+human mean,49.512,39.525,59.449,32,essay,49.5,39.1,59.2
+assisted mean,53.012,43.216,62.364,32,essay,53.0,43.3,62.1
+mean change,3.5,-6.767,15.243,32,essay,3.5,-6.7,15.3
+human sd,29.361,25.053,34.605,32,essay,29.4,25.1,34.9
+assisted sd,27.977,23.898,32.66,32,essay,28.0,23.8,32.8
+sd change,-1.384,-8.684,5.116,32,essay,-1.4,-8.2,5.2
+human mean,47.529,33.597,63.542,16,insurance,47.5,33.4,63.3
+assisted mean,46.257,32.514,58.443,16,insurance,46.3,32.2,58.1
+mean change,-1.271,-9.392,7.293,16,insurance,-1.3,-9.7,7.7
+human sd,31.56,25.065,39.413,16,insurance,31.6,25.2,39.6
+assisted sd,27.23,22.076,33.899,16,insurance,27.2,21.9,33.8
+sd change,-4.33,-12.61,3.143,16,insurance,-4.4,-12.4,3.0
