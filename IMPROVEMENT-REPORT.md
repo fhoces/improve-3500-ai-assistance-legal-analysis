@@ -5,14 +5,14 @@
 | Study | AI Assistance in Legal Analysis: An Empirical Study |
 | Authors | Jonathan H. Choi and Daniel Schwarcz, 2025 |
 | Version used | 73 Journal of Legal Education 384 (2025), https://scholarship.law.umn.edu/faculty_articles/1155 |
-| Census score before | 3 of 7: method described in detail; no code or data published |
-| Census score after | 4 of 7: code now exists, and the exam scores it starts from are not public; mark "our code" |
+| Census score before | 2 of 6: method described in detail; no code or data published |
+| Census score after | 3 of 6: code now exists, and the exam scores it starts from are not public; mark "our code" |
 | Date | 23 December 2026 |
 | Done by | Claude Opus 5.6, under the census project's improvement protocol |
 | Cost | 3.98 dollars at API list prices: 2.60 for the searches, the code and its checks and 1.38 for the second check and this repository |
 
 ## 1. Summary
-The authors published the paper, without code or the students' scores. This repository adds code, written from the paper, from exam scores to the gains with GPT-4. Its last steps also run on the students' points drawn in the paper's figures and give a gain of 28.86 percentile points against the printed 28.9. A score of 4 means that code exists, not that the study has been re-run from the exam scores.
+The authors published the paper, without code or the students' scores. This repository adds code, written from the paper, from exam scores to the gains with GPT-4. Its last steps also run on the students' points drawn in the paper's figures and give a gain of 28.86 percentile points against the printed 28.9. A score of 3 means that code exists, not that the study has been re-run from the exam scores.
 
 ## 2. What the authors published
 The paper only. Searched for more on 23 December 2026:
@@ -45,7 +45,7 @@ The paper only. Searched for more on 23 December 2026:
 
 ## 5. What it does not do
 - It does not go from exam scores to percentiles on real data. That step ran only on made-up files.
-- The points are the authors' own results, as drawn: percentiles, not exam scores. Under the census rule, a last step run on values read off a published figure gives level 4.
+- The points are the authors' own results, as drawn: percentiles, not exam scores. Under the census rule, a last step run on values read off a published figure gives level 3.
 - The points are not all visible. Of the 80 pairs of percentiles behind Table 1, 71 have a dot of their own. The other nine, all in the multiple-choice part, are inferred from Figure 5.
 - It does not run GPT-4 on the exams, which are not public, and does not compute letter grades or the fitted curve of Figure 4.
 - It does not judge the design: a comparison of the same students on two exams, with no control group.
